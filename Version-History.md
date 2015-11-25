@@ -1,6 +1,7 @@
 ##0.90.2
 
 ###New nodes:
+Contributions from [redinkinc](https://github.com/redinkinc)
 - Presets.ByWorkspacePathAndSliderNames
 - Presets.ByWorkspacePathSliderNamesAndNewPath
 - Presets.Clear
