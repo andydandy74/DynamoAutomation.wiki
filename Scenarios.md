@@ -1,0 +1,20 @@
+Regardless of what your slave graph is actually doing with your Revit models, the following abstract scenarios can be identified for the master graphs:
+
+##A: Process Isolated Models
+Some variations:
+- A1: Run the same or multiple slave graph(s) on all models in a folder
+- A2: Run the same or multiple slave graph(s) on all models in a list of folders
+- A3: Run the same or multiple slave graph(s) on a list of models at various locations
+- A4: Run the same or multiple slave graph(s) on all models in a folder and its subfolders
+- A5: Run multiple slave graphs on multiple files according to a matrix
+
+##B: Process Linked Models
+Run one slave graph to find all links in a project, run a second slave graph on all links
+
+##C: Process Loaded Families
+Run a slave graph on all families in a folder, run a second slave graph to load all families into a project
+
+##D: Automate applications other than Revit using Dynamo
+You can also integrate other applications into your workflow, as long as they support basic options like automatic runs and specifying which files to open. Any application that has a command line interface will definitely work.
+
+**The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for all scenarios except scenario D.**
