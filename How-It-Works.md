@@ -1,5 +1,7 @@
 How does batch processing with DynamoAutomation work? **It is based on a master/slave graph model** which means **every batch process will include one master graph and one or several slave graphs**. 
 
+![Master/Slave Model](https://github.com/andydandy74/DynamoAutomation/blob/master/wiki_images/master_slave_model.jpg)
+
 **The [master graph](https://github.com/andydandy74/DynamoAutomation/wiki/Master-Graphs) is always run from the Dynamo sandbox** which means it doesn't contain any Revit specific functionality. It typically has the following tasks:
 - Identify the Revit files to be processed
 - Identify the Dynamo graph(s) to be run on the Revit models
@@ -10,5 +12,3 @@ How does batch processing with DynamoAutomation work? **It is based on a master/
 - Report the extracted information or the actions performed on the model
 
 What this means is that **master graphs can be standardised while slave graphs are very diverse** in what they actually do (also see master graph [scenarios](https://github.com/andydandy74/DynamoAutomation/wiki/Scenarios)).
-
-![Master/Slave Model](https://github.com/andydandy74/DynamoAutomation/blob/master/wiki_images/master_slave_model.jpg)
