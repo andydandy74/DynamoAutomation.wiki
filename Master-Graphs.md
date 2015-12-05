@@ -1,6 +1,6 @@
 ![Master Graph](https://github.com/andydandy74/DynamoAutomation/blob/master/wiki_images/master-graph.png)
 
-A master graph makes use of a number of nodes from the DynamoAutomation package. It always contains the following parts (depending on the complexity of the operation there can be multiple similar instances of those parts, i.e. when utilising multiple slave graphs):
+A master graph makes use of a number of nodes from the DynamoAutomation package. It always contains the following parts (depending on the complexity of the operation there can be multiple similar instances of those parts, i.e. when utilising multiple [slave graphs](https://github.com/andydandy74/DynamoAutomation/wiki/Slave-Graphs)):
 
 ##Model List Creation
 ![Master Graph: Model List Creation](https://github.com/andydandy74/DynamoAutomation/blob/master/wiki_images/master-graph-detail1.png)
