@@ -11,4 +11,4 @@ How does batch processing with DynamoAutomation work? **It is based on a master/
 
 What this means is that master graphs can be standardised while slave graphs are very diverse in what they actually do.
 
-![Master/Slave Model](https://github.com/andydandy74/DynamoAutomation/wiki_images/master_slave_model.jpg)
+![Master/Slave Model](https://github.com/andydandy74/DynamoAutomation/blob/master/wiki_images/master_slave_model.jpg)
