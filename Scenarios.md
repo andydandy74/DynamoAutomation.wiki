@@ -1,4 +1,4 @@
-Regardless of what your slave graph is actually doing with your Revit models, the following abstract scenarios can be identified for the master graphs:
+Regardless of what your [slave graph](https://github.com/andydandy74/DynamoAutomation/wiki/Slave-Graphs) is actually doing with your Revit models, the following abstract scenarios can be identified for the [master graphs](https://github.com/andydandy74/DynamoAutomation/wiki/Master-Graphs):
 
 ##A: Process Isolated Models
 Some variations:
