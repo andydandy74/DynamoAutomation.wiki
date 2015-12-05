@@ -9,7 +9,7 @@ Some variations:
 - A5: Run multiple slave graphs on multiple files according to a matrix
 
 ##B: Process Linked Models
-Run one slave graph to find all links in a project, run a second slave graph on all links
+Run one slave graph to find all links in a project, run a second slave graph on all links. (The variations for scenario A can, of course, be applied to scenario B, too.)
 
 ##C: Process Loaded Families
 Run a slave graph on all families in a folder, run a second slave graph to load all families into a project
@@ -17,4 +17,4 @@ Run a slave graph on all families in a folder, run a second slave graph to load 
 ##D: Automate applications other than Revit
 You can also integrate other applications into your workflow, as long as they support basic options like automatic runs and specifying which files to open. Any application that has a command line interface will definitely work.
 
-**The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for all scenarios except scenario D.**
+**The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for *all* scenarios except scenario D.**
