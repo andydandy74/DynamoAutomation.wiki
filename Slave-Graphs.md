@@ -23,7 +23,7 @@ When building the model processing part of slave graphs, there is only one thing
 * ```Views```
 * ```Wall Types```
 
-Element IDs in different models are likely to vary, even for family types under certain circumstances – so the above methods cannot be considered safe. Instead, **try identifying specific elements by their attributes** (e.g. category, element type, name, host level, parameter value etc.). General collectors like ```All Elements of Category``` and ```All Elements of Type``` are safe but should to be tested when switching to a newer Revit version. 
+Element IDs in different models are likely to vary, even for family types under certain circumstances – so the above methods cannot be considered safe. Instead, **try identifying specific elements by their attributes** (e.g. category, element type, name, host level, parameter value etc.). General collectors like ```All Elements of Category``` and ```All Elements of Type``` are safe but should be tested when switching to a newer Revit version. 
 
 ##Generating Reports
 In theory it is completely optional to create a report of the activities of your slave graph. But since the Dynamo addin is run headless during a batch process, this is the only way of monitoring what the graph is actually doing. And in those cases where the slave graph is used to extract information from the model, a report is usually the desired delivery method. Reports can be generated and stored in a number of ways:
