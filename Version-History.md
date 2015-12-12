@@ -1,4 +1,4 @@
-##0.90.3 (not yet published)
+##0.90.3
 
 ###Fixes:
 - Fixed a bug that would let some nodes appear twice in the node browser
