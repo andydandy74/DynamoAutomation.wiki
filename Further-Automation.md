@@ -1,4 +1,4 @@
-**The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for all of the methods desribed below except the usage of the Windows Task Scheduler.**
+**The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for all of the methods described below except the usage of the Windows Task Scheduler.**
 
 ##Custom Config Files
 Creating and parsing your own configuration files is actually quite easy. It will help you minimise the number of inputs to a single input that reads a custom-made configuration file. Those config files can be simple text files that include attribute-value pairs, like so:
