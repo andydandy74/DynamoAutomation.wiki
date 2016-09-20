@@ -1,3 +1,8 @@
+##1.0.0
+
+### Changes:
+- Added Revit 2017 compatibility
+
 ##0.90.3
 
 ###Fixes:
