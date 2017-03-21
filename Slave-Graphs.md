@@ -5,7 +5,7 @@ Unlike [master graphs](https://github.com/andydandy74/DynamoAutomation/wiki/Mast
 1. **process the model in some way** and
 2. **report back on their activities**.
 
-##Processing the Model
+## Processing the Model
 When building the model processing part of slave graphs, there is only one thing you need to do differently as compared to a graph that processes a single model: avoid being model-specific. **Do not use any nodes that identify specific elements in the model** like the following from the ```Revit > Selection``` category:
 * ```Family Types```
 * ```Floor Types```
@@ -25,7 +25,7 @@ When building the model processing part of slave graphs, there is only one thing
 
 Element IDs in different models are likely to vary, even for family types under certain circumstances – so the above methods cannot be considered safe. Instead, **try identifying specific elements by their attributes** (e.g. category, element type, name, host level, parameter value etc.). General collectors like ```All Elements of Category``` and ```All Elements of Type``` are safe but should be tested when switching to a newer Revit version. 
 
-##Generating Reports
+## Generating Reports
 In theory it is completely optional to create a report of the activities of your slave graph. But since the Dynamo addin is run headless during a batch process, this is the only way of monitoring what the graph is actually doing. And in those cases where the slave graph is used to extract information from the model, a report is usually the desired delivery method. Reports can be generated and stored in a number of ways:
 * **Per-model report**: Generate a separate report for each processed model. This approach may make sense if the reports have to be distributed to various stakeholders.
 * **Aggregated report**: Accumulate all results in a single file (e.g. CSV or Excel). This approach may make sense if the results are to be post-processed in some way or are to be reviewed by a single person or party.
