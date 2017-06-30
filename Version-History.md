@@ -9,6 +9,7 @@
 ### Changes:
 - Support for models with warnings (new debugMode setting in Journal.ByWorkspacePath)
 - Standardized Revit version data type (works with string for all nodes now)
+- JournalFiles.Cleanup will now catch all journal-related files
 
 ### Fixes:
 - Finally achieved compatibility with Revit 2017
