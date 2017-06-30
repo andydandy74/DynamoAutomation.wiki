@@ -8,7 +8,7 @@
 ???
 
 ## 1.0.1
-???
+- Added Dynamo version detection
 
 ## 1.0.0
 
