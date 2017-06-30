@@ -1,13 +1,43 @@
+## 1.3.3 (not yet released)
+
+### New nodes:
+- Journal.PurgeModel
+- Journal.PurgeModels
+- Journal.RevitStartupArguments
+- Process.KillCurrentProcess
+
+### Changes:
+- Support for models with warnings (new debugMode setting in Journal.ByWorkspacePath)
+- Standardized Revit version data type (works with string for all nodes now)
+
+### Fixes:
+- Finally achieved compatibility with Revit 2017
+
 ## 1.3.2
+
+### Fixes:
 - Made Config.Read backwards compatible with any Dynamo 1.x version
 
 ## 1.3.1
-- Added Config.Read
+
+### New nodes:
+- Config.Read
+
+### Changes:
+- Backwards compatibility (all Dynamo 1.x versions) for all custom nodes 
+- Refactoring of ZT nodes
 
 ## 1.3.0
-???
+
+### Changes
+- Modified node execution sequence in JournalFiles.Cleanup
+
+### Fixes
+- Fixed string concatenation bugs in RevitAddinsPath.ByVersion & RevitExecutablePath.ByVersion
 
 ## 1.0.1
+
+### Changes
 - Added Dynamo version detection
 
 ## 1.0.0
