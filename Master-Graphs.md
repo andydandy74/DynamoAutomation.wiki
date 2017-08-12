@@ -10,7 +10,7 @@ The first thing we'll need is a list of models to process. Depending on the [sce
 * **Extracting paths from CSV or Excel files**: This also works fine with built-in nodes. (For some more versatile Excel nodes have a look at package [BumbleBee](https://github.com/ksobon/Bumblebee).)
 * **Extracting paths from a database**: Use package [Slingshot](https://bitbucket.org/archinate/slingshot) for accessing databases with Dynamo.
 * **Extracting paths from linked models**: Use ```Get Documents``` from package archi-lab.net
-* **Combinations of the above methods**: [Scenario A2](https://github.com/andydandy74/DynamoAutomation/wiki/Scenarios#a-process-isolated-models) is a good example for that (extracting directory paths from a CVS file and subsequently browsing them).
+* **Combinations of the above methods**: [Scenario A2](https://github.com/andydandy74/DynamoAutomation/wiki/Scenarios#a-process-isolated-models) is a good example for that (extracting directory paths from a CSV file and subsequently browsing them).
 
 Note that if you are processing a list of specific file locations (i.e. not browsing entire directories) make sure to have Dynamo test whether the files actually exist (in case your list of file names contains outdated information like files that have been moved or renamed). You can use Dynamo's built-in ```File.Exists``` and ```Directory.Exists``` nodes for that.
 
