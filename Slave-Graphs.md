@@ -32,3 +32,6 @@ In theory it is completely optional to create a report of the activities of your
 * **Database storage**: This is more or less just a (slightly more professional) variation of the aggregated report.
 
 The samples contain examples for the first two methods. For storing reports in a database, use package [Slingshot](https://bitbucket.org/archinate/slingshot).
+
+## Difference between Revit 2016 (and earlier) and Revit 2017 (and later)
+Due to some changes in how Dynamo deals with journal files, post-2016 graphs need to include a node that actually **terminates the Revit process** as otherwise Revit would remain idle and the master graph would never launch the next Revit session. Before terminating Revit, make sure the slave graph has run completely, e.g. by using Clockwork's ```Passthrough``` node.
