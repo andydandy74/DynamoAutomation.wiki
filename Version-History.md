@@ -1,4 +1,4 @@
-## 1.3.3 (not yet released)
+## 1.3.3
 
 ### New nodes:
 - Journal.PurgeModel
@@ -12,7 +12,7 @@
 - JournalFiles.Cleanup will now catch all journal-related files
 
 ### Fixes:
-- Finally achieved compatibility with Revit 2017
+- Finally achieved compatibility with Revit 2017 & 2018
 
 ## 1.3.2
 
