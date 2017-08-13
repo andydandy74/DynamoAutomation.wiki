@@ -17,4 +17,7 @@ Run a slave graph on all families in a folder, run a second slave graph to load 
 ## D: Automate applications other than Revit
 You can also integrate other applications into your workflow, as long as they support basic options like automatic runs and specifying which files to open. Any application that has a command line interface will definitely work.
 
+## E: Batch-purge Models
+Purge is one of those commands in Revit that are not accessible with the API. However, it is possible to replay the purge command with a journal file. Since version 1.30.4, DynamoAutomation provides two nodes for doing just that. For this scenario you will only need a master graph.
+
 **The [samples](https://github.com/andydandy74/DynamoAutomation/tree/master/samples) section contains examples for *all* scenarios except scenario D.**
