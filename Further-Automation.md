@@ -20,12 +20,14 @@ Presets were introduced with Dynamo 0.8.2. You can think of presets as something
 * Name your preset.
 When you open a Dynamo graph that contains presets you can bring up the values of a given preset by choosing ```Edit > Presets > Restore Preset > NAME_OF_YOUR_PRESET```. It is currently not possible to edit a preset, but choosing  ```Edit > Presets > Delete Preset > NAME_OF_YOUR_PRESET``` lets you delete a specified preset from the list of stored presets. There is also no way to preview the node values of a preset other than restoring that preset and examining the respective nodes.
 
-DynamoAutomation includes three nodes that facilitate the batch-creation of presets:
-- ```Presets.ByWorkspacePathAndSliderNames```: Creates Presets of all possible combinations of any given ```Integer Slider``` values within a Dynamo workspace and adds them to the original workspace file.
-- ```Presets.ByWorkspacePathSliderNamesAndNewPath```: As above, except that it creates a new separate Preset file
-- ```Presets.Clear```: Removes all Presets from a given workspace file.
+> DynamoAutomation includes three nodes that facilitate the batch-creation of presets:
+> - ```Presets.ByWorkspacePathAndSliderNames```: Creates Presets of all possible combinations of any given ```Integer Slider``` values within a Dynamo workspace and adds them to the original workspace file.
+> - ```Presets.ByWorkspacePathSliderNamesAndNewPath```: As above, except that it creates a new separate Preset file
+> - ```Presets.Clear```: Removes all Presets from a given workspace file.
 
-Since this approach stores the data directly in the graph it may be considered superior to working with custom configuration files. In the end, it's probably a matter of taste and how you want to maintain your automation scenarios. Note that while you can use presets in both Dynamo Sandbox and the Revit addin, **presets currently cannot be triggered in the Revit addin** so you might want to use presets with master slaves and configuration files with slave scripts.
+> Since this approach stores the data directly in the graph it may be considered superior to working with custom configuration files. In the end, it's probably a matter of taste and how you want to maintain your automation scenarios. Note that while you can use presets in both Dynamo Sandbox and the Revit addin, **presets currently cannot be triggered in the Revit addin** so you might want to use presets with master slaves and configuration files with slave scripts.
+
+Please note that the three presets nodes currently are not working currently.
 
 ## Running Dynamo Headless
 The Dynamo CLI is Dynamo's command line interface and was also introduced in Dynamo 0.8.2. It allows you to run the Dynamo sandbox headless by supplying a number of arguments. You can find more information about it on the [Dynamo wiki](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface). With the provided samples you can test the following scenarios:
