@@ -21,6 +21,8 @@ The next step is creating the journal files that we will need for running the ba
 - ```revitFilePath``` takes the list of Revit model paths we acquired in the previous step
 - ```workspacePath``` points to the slave graph (see chapters Master and Slave and Slave Graphs) we want to run on the models
 - ```journalFilePath``` specifies the name and path of each journal file that is to be generated. **The journal files need to be written to Revit's addins directory.** You can use the ```RevitAddinsPath.ByVersion``` node included in the package to retrieve the default addins path for your particular version of Revit.
+- ```revitVersion``` specifies the version of Revit to be used (because journal contents will differ between pre-2017 and post-2016 Revit)
+- ```debugMode``` allows to run Revit in Permissive Journal Mode. That means that any errors or warnings that are encountered when opening the file or executing journal commands are ignored as best as possible. Set this input to true if you're processing models that are likely to produce warnings on being openend (e.g. missing links etc.).
 
 The resulting journal files contain the following commands:
 - Open the specified model
