@@ -1,3 +1,8 @@
+## 1.3.4
+
+### Fixes:
+- Unblocked Zero Touch nodes
+
 ## 1.3.3
 
 ### New nodes:
