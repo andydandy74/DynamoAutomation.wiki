@@ -1,8 +1,9 @@
-## 1.31.0 (not yet released)
+## 1.31.1 (not yet released)
 ### New nodes:
 - Config.GetPath
 
 ### Changes:
+- As long as DynamoAutomation has a dependency on Clockwork, it will from now on follow Clockwork's version naming.
 - Dependency updated to latest Clockwork version
 - Removed all Presets nodes (nodes were not working any more and presets will be discarded in Dynamo 2.0 anyway)
 - All Journal nodes will now check any file paths (models and Dynamo graphs) for journal compatibility
