@@ -1,4 +1,4 @@
-## 1.31.1 (not yet released)
+## 1.31.1
 ### New nodes:
 - Config.GetPath
 
