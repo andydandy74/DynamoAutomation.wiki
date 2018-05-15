@@ -1,4 +1,8 @@
 ## 1.31.2 (not yet released)
+### New nodes:
+- Journal.AuditModel
+- Journal.AuditModels
+
 ### Changes:
 - RevitAddinsPath.ByVersion & RevitExecutablePath.ByVersion now default to Revit 2018
 - Removed dependency on Clockwork package
