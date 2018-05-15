@@ -4,6 +4,7 @@
 - Journal.AuditModels
 
 ### Changes:
+- Journal.ByWorkspacePath, Journal.PurgeModel & Journal.PurgeModels now support opening Revit projects in audit mode
 - RevitAddinsPath.ByVersion & RevitExecutablePath.ByVersion now default to Revit 2018
 - Removed dependency on Clockwork package
 
