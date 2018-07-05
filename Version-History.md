@@ -1,13 +1,10 @@
-## 1.31.3 (not yet released)
+## 1.31.2 (not yet released)
 ### New nodes:
 - Journal.AuditModel
 - Journal.AuditModels
 
 ### Changes:
 - Journal.ByWorkspacePath, Journal.PurgeModel & Journal.PurgeModels now support opening Revit projects in audit mode
-
-## 1.31.2 (not yet released)
-### Changes:
 - RevitAddinsPath.ByVersion & RevitExecutablePath.ByVersion now default to Revit 2018
 - Removed dependency on Clockwork package
 
