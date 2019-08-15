@@ -1,4 +1,4 @@
-## 1.31.2 (not yet released)
+## 1.34.0 (not yet released)
 ### New nodes:
 - Journal.AuditModel
 - Journal.AuditModels
